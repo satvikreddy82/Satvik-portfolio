@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Satvik Reddy — Software Engineer</title>
+    <meta name="description" content="Vaddi Hima Satvik Reddy • Computer science student, developer and creator."><!-- Theme script runs before styles to respect the saved preference. -->
+    <script src="theme.js"></script>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <!-- GLOBAL EFFECTS — decorative texture and scroll progress bar. -->
+    <div class="grain" aria-hidden="true"></div>
+    <div class="progress" aria-hidden="true"></div>
+    <!-- NAVIGATION — sticky header, section links, theme, motion, sound and mobile menu. -->
+    <header class="navbar"><a class="brand" href="#home" aria-label="Satvik Reddy home">SR<span>.</span></a>
+      <nav aria-label="Main navigation" id="nav"><a href="#home" class="active">Home</a>
+        <a href="#work">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#about">Journey</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions"><button id="theme-toggle" class="icon-button" aria-pressed="false" title="Switch to light theme" aria-label="Switch to light theme"><span class="theme-symbol" aria-hidden="true">☀</span><span class="theme-label">Light</span></button>
+        <button id="motion-toggle" class="icon-button" aria-pressed="false" title="Pause animation" aria-label="Pause animation"><span class="motion-dot"></span><span class="motion-label">Motion</span></button>
+        <button id="sound" class="icon-button" aria-pressed="false" title="Toggle sound"><span class="sound-wave"><i></i><i></i><i></i></span><span class="sound-label">Sound off</span></button>
+        <button id="menu" aria-expanded="false" aria-controls="nav" aria-label="Open navigation"><span></span><span></span></button>
+      </div>
+    </header>
+    <main>
+      <!-- HERO — edit your name, role, short introduction and call-to-action buttons here. -->
+      <section id="home" class="hero">
+        <!-- PARTICLE BACKGROUND — motion.js draws and animates the particles. -->
+        <canvas id="stars" aria-hidden="true"></canvas>
+        <div class="hero-grid" aria-hidden="true"></div>
+        <div class="hero-copy">
+          <div class="availability hero-in"><i></i> Open to internships
+          </div>
+          <p class="hero-intro hero-in">Hey, I'm</p>
+          <h1><span class="line"><span>Vaddi Hima</span></span><span class="line last"><span>Satvik <em>Reddy.</em></span></span>
+          </h1>
+          <div class="role hero-in"><span></span>
+            <div class="role-text">Aspiring software engineer</div>
+          </div>
+          <p class="hero-description hero-in">Computer Science at SASTRA. I build thoughtful digital products at the intersection of web development, AI and real-world problems.</p>
+          <div class="hero-actions hero-in"><a class="button primary magnet" href="#work">Explore my work</a>
+            <a class="button secondary magnet" href="#contact">Let's connect</a>
+          </div>
+        </div>
+        <!-- PORTRAIT — photo, animated orbital rings and floating achievement cards. -->
+        <div class="hero-visual" aria-label="Portrait of Satvik Reddy">
+          <div class="halo">
+            <div class="ring r1"></div>
+            <div class="ring r2"></div>
+            <div class="ring r3"></div>
+            <div class="ring r4"></div>
+            <div class="orbit orbit-a"><b></b>
+            </div>
+            <div class="orbit orbit-b"><b></b>
+            </div>
+          </div>
+          <div class="portrait-stage">
+            <div class="portrait-frame"><img src="satvik.webp?v=3" alt="Satvik Reddy wearing a black suit and glasses" width="1122" height="1402" fetchpriority="high">
+              <div class="photo-shade"></div>
+              <div class="photo-caption"><span>Vaddi Hima Satvik Reddy</span><span>INDIA</span>
+              </div>
+            </div>
+          </div>
+          <div class="floating-label float-a"><span class="cross">+</span><b>8.56</b><span>CGPA</span>
+          </div>
+          <div class="floating-label float-b"><span class="cross">+</span><b>Top 30</b><span>TEJAS 2026</span>
+          </div>
+        </div>
+        <div class="hero-foot"><a href="#work" class="scroll-cue"><span class="mouse"><i></i></span> Scroll to explore</a><span class="local"><i></i> India <time></time></span>
+        </div>
+      </section>
+      <!-- SKILLS TICKER — scrolling skill names; keep both groups identical for a seamless loop. -->
+      <div class="ticker" aria-label="Core skills">
+        <div class="ticker-track">
+          <div class="ticker-group"><span>React</span><b>✦</b><span>JavaScript</span><b>✦</b><span>TypeScript</span><b>✦</b><span>C++</span><b>✦</b><span>Python</span><b>✦</b><span>Node.js</span><b>✦</b><span>Supabase</span><b>✦</b><span>AI</span><b>✦</b>
+          </div>
+          <div class="ticker-group" aria-hidden="true"><span>React</span><b>✦</b><span>JavaScript</span><b>✦</b><span>TypeScript</span><b>✦</b><span>C++</span><b>✦</b><span>Python</span><b>✦</b><span>Node.js</span><b>✦</b><span>Supabase</span><b>✦</b><span>AI</span><b>✦</b>
+          </div>
+        </div>
+      </div>
+      <!-- PROJECTS — exactly two project cards; edit descriptions, tags and illustrations here. Full details live in ui.js. -->
+      <section class="section" id="work">
+        <div class="section-heading reveal">
+          <div>
+            <p class="overline">Selected work</p>
+            <h2>Built with <em>purpose.</em>
+            </h2>
+          </div>
+          <p>Two projects that turn complex problems into useful experiences.</p>
+        </div>
+        <!-- PROJECT CAROUSEL CONTROLS — navigate or pause automatic scrolling. -->
+        <div class="project-toolbar reveal" hidden>
+          <div class="carousel-status"><span class="carousel-status-dot"></span><span id="carousel-status-text">Auto-scrolling</span></div>
+          <div class="project-controls" aria-label="Project carousel controls">
+            <button class="button carousel-button" type="button" data-step="-1" aria-controls="project-track">Previous</button>
+            <button class="button carousel-button carousel-toggle" type="button" aria-pressed="false" aria-controls="project-track">Pause</button>
+            <button class="button carousel-button" type="button" data-step="1" aria-controls="project-track">Next</button>
+          </div>
+        </div>
+        <!-- PROJECT CAROUSEL WINDOW — project-carousel.js moves the track horizontally. -->
+        <div class="project-window reveal" role="region" aria-label="Featured project carousel">
+          <div class="project-grid" id="project-track">
+          <!-- COGNIFY — animated example of the assessment builder and project summary. -->
+          <article class="project" data-tilt>
+            <div class="project-art cog-art">
+              <div class="art-glow"></div>
+              <div class="project-visual cog-ui" aria-label="Stylized illustration of CogniFy exam builder">
+                <div class="ui-top"><span class="ui-mark">C.</span><strong>CogniFy</strong>
+                  <div class="ui-avatar">S</div>
+                </div>
+                <div class="cog-content">
+                  <div class="ui-sidebar"><i></i><i></i><i></i><i></i>
+                  </div>
+                  <div class="ui-main">
+                    <div class="ui-title">Assessment builder</div>
+                    <div class="ui-row">
+                      <div><b>Course outcomes</b><span>Mapped questions</span>
+                      </div>
+                      <div class="tiny-chart"><i></i><i></i><i></i><i></i><i></i>
+                      </div>
+                    </div>
+                    <div class="ui-paper">
+                      <div><b>Computer Science</b><span>Question paper</span>
+                      </div><i></i><i></i><i></i><em>Review ready</em>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="art-label"><span class="art-dot"></span> AI × Education · Illustration
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-title">
+                <h3>CogniFy</h3><span>TEJAS · Top 30</span>
+              </div>
+              <p>AI-powered assessment platform to generate, map and review outcome-based university exams.</p>
+              <div class="tags"><span>React</span><span>TypeScript</span><span>Supabase</span><span>Gemini</span>
+              </div><button class="button project-button" data-project="cognify" aria-label="Explore CogniFy">Explore project <span>+</span></button>
+            </div>
+          </article>
+          <!-- AIRAWARE AI — animated example air-quality interface and project summary. -->
+          <article class="project" data-tilt>
+            <div class="project-art air-art">
+              <div class="art-glow"></div>
+              <div class="air-orbit"></div>
+              <div class="project-visual air-ui" aria-label="Stylized illustration of AirAware AI air quality overview">
+                <div class="ui-top"><span class="air-logo">✳</span><strong>AirAware AI</strong><span class="air-live"><i></i> Overview</span>
+                </div>
+                <div class="air-content">
+                  <div class="air-display"><span>Air quality insight</span>
+                    <div class="gauge">
+                      <div class="gauge-core"><strong>AQI</strong><small>Air quality</small>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="air-side">
+                    <div>AI insights<span></span><span></span>
+                    </div>
+                    <div>Environment
+                      <div class="wave-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="art-label"><span class="art-dot"></span> AI × Environment · Illustration
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-title">
+                <h3>AirAware AI</h3><span>Hack2Skill</span>
+              </div>
+              <p>An AI-powered air quality experience designed to help people understand the air around them.</p>
+              <div class="tags"><span>AI</span><span>Web development</span><span>Air quality</span>
+              </div><button class="button project-button" data-project="airaware" aria-label="Explore AirAware AI">Explore project <span>+</span></button>
+            </div>
+          </article>
+          </div>
+        </div>
+      </section>
+      <!-- SKILLS — category tabs; the skill data and cards are generated by ui.js. -->
+      <section class="section skills-section" id="skills">
+        <div class="section-heading reveal">
+          <div>
+            <p class="overline">My toolkit</p>
+            <h2>Always <em>evolving.</em>
+            </h2>
+          </div>
+          <p>The languages, frameworks and tools I use to bring ideas to life.</p>
+        </div>
+        <div class="skills-layout">
+          <div class="skill-nav reveal" role="tablist" aria-label="Skill categories"><button class="skill-tab active" role="tab" aria-selected="true" aria-controls="skill-panel" data-skill="frontend"><span>Frontend</span></button>
+            <button class="skill-tab" role="tab" aria-selected="false" aria-controls="skill-panel" data-skill="backend"><span>Backend &amp; data</span></button>
+            <button class="skill-tab" role="tab" aria-selected="false" aria-controls="skill-panel" data-skill="languages"><span>Programming</span></button>
+            <button class="skill-tab" role="tab" aria-selected="false" aria-controls="skill-panel" data-skill="tools"><span>Tools &amp; AI</span></button>
+          </div>
+          <div id="skill-panel" role="tabpanel" class="skill-panel reveal">
+            <div class="skill-grid" id="skill-grid"></div>
+          </div>
+        </div>
+      </section>
+      <!-- JOURNEY — biography, education, milestones and animated counters. Change both data-count and visible value when editing a number. -->
+      <section id="about" class="section about">
+        <div class="section-heading reveal">
+          <div>
+            <p class="overline">My journey</p>
+            <h2>Progress over <em>perfection.</em>
+            </h2>
+          </div>
+        </div>
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <p>I'm Vaddi Hima Satvik Reddy, a second-year B.Tech Computer Science and Engineering student at SASTRA Deemed University, Thanjavur.</p>
+            <p>I enjoy building full-stack web apps, exploring artificial intelligence and strengthening my problem-solving skills through data structures and algorithms.</p>
+            <div class="stats">
+              <div><strong data-count="8.56" data-decimals="2">8.56</strong><span>CGPA</span>
+              </div>
+              <div><strong data-count="50">50</strong><span>Day LeetCode streak</span>
+              </div>
+            </div>
+          </div>
+          <div class="timeline reveal">
+            <div class="journey-line"><i></i>
+            </div>
+            <article><span class="point"></span>
+              <div><span class="date">EDUCATION</span>
+                <h3>SASTRA Deemed University</h3>
+                <p>B.Tech · Computer Science &amp; Engineering</p>
+              </div>
+            </article>
+            <article><span class="point"></span>
+              <div><span class="date">SCHOLARSHIP</span>
+                <h3>Reliance Foundation Scholar</h3>
+              </div>
+            </article>
+            <article><span class="point"></span>
+              <div><span class="date">HACKATHON</span>
+                <h3>TEJAS Grand Finale</h3>
+                <p>Top 30 teams · CogniFy</p>
+              </div>
+            </article>
+            <article><span class="point"></span>
+              <div><span class="date">COMMUNITY</span>
+                <h3>Web Development Club</h3>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <!-- CONTACT — edit your invitation text and feedback form here. Add actual URLs in links.js. -->
+      <section id="contact" class="section contact">
+        <div class="contact-orb" aria-hidden="true"></div>
+        <div class="contact-copy reveal">
+          <p class="overline">Let's connect</p>
+          <h2>Let's build<br><em>something great.</em>
+          </h2>
+          <p>I'm open to internships, collaborations and conversations about software, AI and creative technology.</p>
+          <div class="social-links"><button class="button" data-link="github" disabled title="Link to be added">GitHub</button>
+            <button class="button" data-link="linkedin" disabled title="Link to be added">LinkedIn</button>
+            <button class="button" data-link="email" disabled title="Email to be added">Email</button>
+            <button class="button" data-link="resume" disabled title="Resume to be added">Resume</button>
+          </div><small id="contact-link-note">Contact links coming soon.</small>
+        </div>
+        <!-- FEEDBACK — submits to /api/feedback; the Vercel function validates and saves the message. -->
+        <form class="feedback reveal">
+          <h3>Anonymous feedback</h3>
+          <p>Your message is saved with a random ID and timestamp. Please leave out personal details.</p><label for="message">Your message</label>
+          <textarea id="message" maxlength="1500" required placeholder="What worked well? What could I improve?"></textarea><button class="button primary" type="submit">Send feedback</button>
+          <div role="status" id="result"></div>
+        </form>
+      </section>
+    </main>
+    <!-- FOOTER — copyright text and back-to-top navigation. -->
+    <footer><a class="brand" href="#home">SR<span>.</span></a><span>Vaddi Hima Satvik Reddy · 2026</span><a href="#home">Back to top</a>
+    </footer>
+    <!-- PROJECT DETAILS DIALOG — shared modal populated by ui.js when a project is opened. -->
+    <dialog id="project-dialog" aria-labelledby="dialog-title">
+      <div class="dialog-head">
+        <p class="overline" id="dialog-category"></p><button class="close" aria-label="Close project details">×</button>
+      </div>
+      <h2 id="dialog-title"></h2>
+      <p id="dialog-description"></p>
+      <div id="dialog-features"></div>
+      <div class="dialog-links"><button class="button" data-project-link="live" disabled title="Link to be added">Live demo</button>
+        <button class="button" data-project-link="code" disabled title="Link to be added">Source code</button>
+      </div><small id="project-link-note">Project links coming soon.</small>
+    </dialog>
+    <!-- SCRIPTS — editable links, visual animation engine and user interactions. -->
+    <script src="links.js"></script>
+    <script src="motion.js"></script>
+    <script src="project-carousel.js"></script>
+    <script src="ui.js"></script>
+  </body>
+</html>
